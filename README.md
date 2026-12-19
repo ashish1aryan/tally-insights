@@ -4,7 +4,7 @@ Dashboards from your Tally data (sales, purchases, expenses), alerts on expenses
 
 ## ⬇️ Download
 
-**[Download TallyInsights-windows.zip (latest version)](https://github.com/ashish1aryan/tally-insights/releases/latest/download/TallyInsights-windows.zip)**
+**[Download TallyInsights-windows.zip (latest version)](https://github.com/ashish1aryan/tally-insights/raw/main/downloads/TallyInsights-windows.zip)**
 
 All versions: [Releases](https://github.com/ashish1aryan/tally-insights/releases)
 
