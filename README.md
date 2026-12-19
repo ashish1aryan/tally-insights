@@ -29,4 +29,6 @@ It opens with demo data. To use your own data:
 
 Download the latest zip, close the app, and replace the program folder. Your data and settings are kept separately (in `%APPDATA%\TallyInsights`) and stay as they are.
 
+**If figures look wrong:** Settings › *Check data against Tally* compares the app with Tally ledger by ledger; use *Copy report* to send the result for help.
+
 Requires Windows 10 or 11 (uses Microsoft Edge to show the app window).
