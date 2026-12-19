@@ -18,9 +18,11 @@ All versions: [Releases](https://github.com/ashish1aryan/tally-insights/releases
 
 It opens with demo data. To use your own data:
 
-1. In Tally: **F1 Help › Settings › Connectivity** → *TallyPrime acts as* **Both**, port **9000**. Restart Tally and open your company.
-2. In Tally Insights: **Settings › Tally connection** → *Data source* **My Tally** → **Test & list companies** → choose your company → **Save & full sync now**.
+1. In Tally: **F1 Help › Settings › Connectivity** → *TallyPrime acts as* **Both**, port **9000**. Restart Tally and open the company (or companies) you want to read.
+2. In Tally Insights: open the **company switcher** (top left) → **＋ Add company from Tally…** → **List companies open in Tally** → choose a company → **Add & read this company**. Repeat for each company you want; you choose which ones.
    If Tally runs on another PC in the office, enter that PC's name or IP address instead of `localhost` (Windows Firewall on that PC must allow port 9000).
+
+Each company is kept separately (figures, client contacts, reminder settings and history), and you switch between them in the switcher. New companies start with automatic reminders **off**.
 3. For reminders, set up email under **Settings › Email**. For Gmail, use an *App password*.
 
 **If several people in the office use it:** turn on *automatic reminders* on **one PC only**. Each PC keeps its own reminder history, so two PCs sending would remind clients twice.
