@@ -1,0 +1,32 @@
+# Tally Insights for Windows
+
+Dashboards from your Tally data (sales, purchases, expenses), alerts on expenses that are rising and where to control them, which clients to focus on, and automatic payment reminders to clients by email / WhatsApp.
+
+## ⬇️ Download
+
+**[Download TallyInsights-windows.zip (latest version)](https://github.com/ashish1aryan/tally-insights/releases/latest/download/TallyInsights-windows.zip)**
+
+All versions: [Releases](https://github.com/ashish1aryan/tally-insights/releases)
+
+## Install
+
+1. Download the zip above.
+2. Right-click the zip → **Properties** → tick **Unblock** (if shown) → **OK**.
+3. Right-click → **Extract All**, to a permanent folder such as `C:\TallyInsights`.
+4. Open the folder and double-click **TallyInsights.exe**. Tip: right-click it → *Send to* → *Desktop (create shortcut)*.
+5. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway** (the app is not code-signed).
+
+It opens with demo data. To use your own data:
+
+1. In Tally: **F1 Help › Settings › Connectivity** → *TallyPrime acts as* **Both**, port **9000**. Restart Tally and open your company.
+2. In Tally Insights: **Settings › Tally connection** → *Data source* **My Tally** → **Test & list companies** → choose your company → **Save & full sync now**.
+   If Tally runs on another PC in the office, enter that PC's name or IP address instead of `localhost` (Windows Firewall on that PC must allow port 9000).
+3. For reminders, set up email under **Settings › Email**. For Gmail, use an *App password*.
+
+**If several people in the office use it:** turn on *automatic reminders* on **one PC only**. Each PC keeps its own reminder history, so two PCs sending would remind clients twice.
+
+## Updating
+
+Download the latest zip, close the app, and replace the program folder. Your data and settings are kept separately (in `%APPDATA%\TallyInsights`) and stay as they are.
+
+Requires Windows 10 or 11 (uses Microsoft Edge to show the app window).
