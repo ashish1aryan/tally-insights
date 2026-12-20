@@ -2,6 +2,8 @@
 
 Dashboards from your Tally data (sales, purchases, expenses), alerts on expenses that are rising and where to control them, which clients to focus on, and automatic payment reminders to clients by email / WhatsApp.
 
+**New in this version:** ask questions about your business in plain words (with charts, using your own free Gemini key), every voucher and ledger from Tally, due lists as PDF / Word / JPEG, Excel download of any table, slow & dead stock, customer & item trends, a daily or weekly summary email, a list of old clients to win back, expenses this year vs last year with monthly budgets, cost per unit made, and earlier financial years kept for comparison.
+
 ## ⬇️ Download
 
 **[Download TallyInsights-windows.zip (latest version)](https://github.com/ashish1aryan/tally-insights/raw/main/downloads/TallyInsights-windows.zip)**
